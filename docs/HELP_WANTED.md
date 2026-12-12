@@ -1,5 +1,7 @@
 # Focused developer questions
 
+> **12 December 2026:** archived track. Questions about the official openATV GTX Combo image belong with its maintainers ([development discussion](https://www.linuxsat-support.com/thread/164261-first-full-open-source-box-coming/)). The questions below are kept as history.
+
 1. What frontend-to-adapter-to-demux registration and TS input path is correct for `M88RS6060` on a GTMedia GTX Combo running the actual OpenATV kernel?
 2. At which stage did the recorded SDT failure occur: tuner/TS input, hardware demux routing, Linux DVB section filters, or Enigma2 scan state?
 3. Which minimal sanitized `dmesg`, frontend-lock, DVB filter IOCTL and PAT/SDT traces distinguish those candidate failures?

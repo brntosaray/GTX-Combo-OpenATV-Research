@@ -1,11 +1,13 @@
 # GTMedia GTX Combo — OpenATV / Enigma2 community research
 
-**Community:** [Discussions](https://github.com/brntosaray/GTX-Combo-OpenATV-Research/discussions) · [Welcome topic (ready to publish)](docs/COMMUNITY_WELCOME.md) · [Issues](https://github.com/brntosaray/GTX-Combo-OpenATV-Research/issues)
+**Community:** [Discussions](https://github.com/brntosaray/GTX-Combo-OpenATV-Research/discussions) · [Welcome topic](docs/COMMUNITY_WELCOME.md) · [Issues](https://github.com/brntosaray/GTX-Combo-OpenATV-Research/issues)
 
 
 **GTMedia GTX Combo (Amlogic S905X3) • Experimental external-drive OpenATV / Enigma2 DVB research**
 
-> **Updated 22 November 2026:** **OpenBH/XC Enigma2 on one GTX Combo has operator-confirmed working satellite picture and sound; the operator also reports terrestrial reception working.** These are **OpenBH/XC findings**, not proof that an unmodified OpenATV image works in the same way. Terrestrial post-fix logs and complete build manifest have not yet been published. This is not an official GTMedia/OpenATV release or a downloadable working image.
+> **Status as of 12 December 2026 — archived research track.** The official **openATV GTX Combo port by Captain and the openATV team** is the recommended Enigma2 route for this receiver (links below). This repository keeps the earlier independent OpenATV and OpenBH/XC experiments as history only. Active independent work continues on Android Mars in the [Mars research repository](https://github.com/brntosaray/GTX-Combo-Mars-Research).
+>
+> **Historical note, 22 November 2026:** **OpenBH/XC Enigma2 on one GTX Combo has operator-confirmed working satellite picture and sound; the operator also reports terrestrial reception working.** These are **OpenBH/XC findings**, not proof that an unmodified OpenATV image works in the same way. Terrestrial post-fix logs and complete build manifest have not yet been published. This is not an official GTMedia/OpenATV release or a downloadable working image.
 
 ## Official openATV GTX Combo port — November 2026
 
@@ -15,7 +17,7 @@
 - [Original development discussion on LinuxSat](https://www.linuxsat-support.com/thread/164261-first-full-open-source-box-coming/)
 - [Independent r4 test results and backup guidance](docs/CAPTAIN_OPENATV_R4_2026-11-28.md)
 
-The operator tested r4 from external USB HDD and chose to archive this independent OpenATV investigation after reporting the official release. Earlier OpenBH/XC experiments below remain historical, separate from Captain's port.
+The operator tested Captain's builds from internal eMMC (from 26 November) and r4 from external USB HDD, and archived this independent OpenATV investigation after the official release. On 2 December 2026 the operator reported that PiP, fan, front-panel behavior at power-off and a stable LAN MAC were working on Captain's build; these observations are not independently repeated here. Earlier OpenBH/XC experiments below remain historical, separate from Captain's port.
 
 ## Purpose
 

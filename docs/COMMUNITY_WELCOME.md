@@ -4,6 +4,10 @@
 
 Hello, I'm **EMO**. This repository documents experimental **OpenATV/Enigma2** work for the **GTMedia GTX Combo (Amlogic S905X3)**. The intended approach uses an **external USB/HDD boot medium**, preserving the internal Android Mars installation.
 
+## Status — 12 December 2026
+
+This research track is **archived**. For Enigma2 on the GTX Combo, use the **official openATV GTX Combo port by Captain and the openATV team** (see the [README](../README.md)). The notes below are kept as history. Independent work continues on [Android Mars](https://github.com/brntosaray/GTX-Combo-Mars-Research).
+
 ## Update — 22 November 2026 (OpenBH/XC track)
 
 **OpenBH/XC Enigma2 on the GTX Combo:** the operator confirmed DVB-S/S2 satellite **picture and sound** after an XC frontend/TS mapping correction and now reports **terrestrial reception working**. Satellite video is supported by a captured `VIDEO_START` log; the full post-fix terrestrial test logs are still not available in the public record. This result is **specific to OpenBH/XC**, not proof that the earlier OpenATV image is identically fixed.

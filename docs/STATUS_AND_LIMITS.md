@@ -1,5 +1,7 @@
 # Enigma2 image-specific status and boundaries (22 November 2026)
 
+> **12 December 2026:** archived track. The official openATV GTX Combo port by Captain and the openATV team supersedes the independent experiments below; see the [README](../README.md).
+
 ## Evidence and reported context
 
 - Platform: operator-owned GTMedia GTX Combo / Amlogic S905X3.
